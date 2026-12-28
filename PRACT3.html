@@ -8,26 +8,30 @@
 <body>
 
     <h2>JSON Object Output</h2>
-    <p id="output"></p>
+    <P id="output"></p>
 
     <script>
-        let student = {
-            "name": "Anand",
-            "rollNo": 101,
-            "course": "Client Side Scripting",
-            "marks": {
-                "HTML": 85,
-                "CSS": 90,
-                "JavaScript": 88
+    
+        let info={
+            "Name":"sanyukta",
+            "rollno":"202",
+            "adharno":"1234",
+            "mob":"8263995994",
+            "marks":{
+                "math":"89",
+                "cpp":"98",
+                "java":"89"
             }
         };
 
         let result =
-            "Name: " + student.name + "<br>" +
-            "Roll No: " + student.rollNo + "<br>" +
-            "Course: " + student.course + "<br>" +
-            "HTML Marks: " + student.marks.HTML + "<br>" +
-            "CSS Marks: " + student.marks.CSS;
+            "Name: " + info.Name + "<br>" +
+            "Roll No: " + info.rollno + "<br>" +
+            "Adharno: " + info.adharno + "<br>" +
+            "MOB: "+ info.mob +  "<br>" +
+            "Math Marks: " + info.marks.math + "<br>" +
+            "Cpp Marks: " + info.marks.cpp  +  "<br>"  +
+            "Java marks:" + info.marks.java ;
 
         document.getElementById("output").innerHTML = result;
     </script>
